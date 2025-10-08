@@ -1,0 +1,27 @@
+[
+{
+  "OrderType": "Order",
+  "Name": "Testitilaus",
+  "CompanyId": 1,
+  "ProductionDescription": "Kuvaus",
+  "PlannedStartProduction": "2026-01-28",
+  "PlannedReadyForDelivery": "2026-02-27",
+  "Products": [
+    {
+
+      "ProductTypeName": "Flyer",
+      "Name": "Esite123",
+      "Quantity": 100,
+      "NumberOfPages": "2",
+      "Width": 105,
+      "Height": 148,
+      "FrontColors": 4,
+      "BackColors": 1,
+      "ArticleId": 0,
+      "Operations": "Leikkaus"
+    }
+  ],
+  "Tags": "zeroTags",
+  "CreatedFrom": "myyja"
+}
+]
